@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-family-roboto: "Roboto", sans-serif;
+  --font-family-bangers: "Bangers", cursive;
+  --color-brandRed: #E83131;
+
+}
+
+body {
+  font-family: var(--font-family-roboto);
+  background-color: white;
+  color: #1f2937;
+}
+
+h1, h2, h3, h4, h5, h6, .font-bangers {
+  font-family: var(--font-family-bangers);
+  color: var(--color-brandRed);
+
+}
